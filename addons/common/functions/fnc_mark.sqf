@@ -54,17 +54,17 @@ private _markerName = _prefix + (str _ref);
 private _marker = createMarker [_markerName, _pos];
 
 // Set marker properties
-_marker setMarkerColorLocal _color;
-_marker setMarkerShapeLocal _shape;
+_marker setMarkerColor _color;
+_marker setMarkerShape _shape;
 
 if (_shape == "ICON") then {
-    _marker setMarkerTypeLocal _type;
+    _marker setMarkerType _type;
 } else {
-    _marker setMarkerBrushLocal _type;
+    _marker setMarkerBrush _type;
 };
 
-_marker setMarkerSizeLocal _size;
-_marker setMarkerDirLocal _dir;
+_marker setMarkerSize _size;
+_marker setMarkerDir _dir;
 _marker setMarkerText _text;
 
 // Add to marker tracking array if it exists
