@@ -39,7 +39,7 @@ while {((EGVAR(missionmodules,active)) and {(EGVAR(missionmodules,debug))})} do
 
         private _mark = _markers select _foreachIndex;
 
-        _mark setMarkerColorLocal _color;
+        _mark setMarkerColor _color;
         _mark setMarkerAlpha _alpha;
     } forEach _strArea;
     };
