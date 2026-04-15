@@ -7,8 +7,8 @@ private _code = {
 	while {!(isNull _HQ)} do {
 		sleep 5;
 
-		_ia setMarkerPosLocal (position _front);
-		_ia setMarkerDirLocal (direction _front);
+		_ia setMarkerPos (position _front);
+		_ia setMarkerDir (direction _front);
 		_ia setMarkerSize (size _front);
 
 		if (_HQ getVariable [QEGVAR(common,kIA),false]) exitWith {}
@@ -46,11 +46,11 @@ private _code2 = {
 
 		_ia = "markFront" + (str _HQ);
 		_ia = createMarker [_ia,_position];
-		_ia setMarkerColorLocal "ColorRed";
-		_ia setMarkerShapeLocal _shape;
-		_ia setMarkerSizeLocal [_xAxis, _yAxis];
-		_ia setMarkerDirLocal _direction;
-		_ia setMarkerBrushLocal "Border";
+		_ia setMarkerColor "ColorRed";
+		_ia setMarkerShape _shape;
+		_ia setMarkerSize [_xAxis, _yAxis];
+		_ia setMarkerDir _direction;
+		_ia setMarkerBrush "Border";
 		_ia setMarkerColor "ColorKhaki";
 		_SCRname = "Front2";
 		[[_HQ, _front, _ia], _code] call EFUNC(common,spawn)
