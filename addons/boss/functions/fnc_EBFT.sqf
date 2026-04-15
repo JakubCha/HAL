@@ -35,15 +35,15 @@ if (_HQ getVariable [QEGVAR(core,infoMarkers),false]) then {
 
             };
 
-            _mrk setMarkerTypeLocal _mrktype;
-            _mrk setMarkerColorLocal _mrkcolor;
+            _mrk setMarkerType _mrktype;
+            _mrk setMarkerColor _mrkcolor;
 
             private "_mrk2";
             if not (_mrksize == -1) then {
 
                 _mrk2 = _x getVariable "FirstMarkE2";
                 if (isNil "_mrk2") then {_mrk2 = createMarker ["markE2" + (str _x),(leader _x)];_x setVariable ["FirstMarkE2",_mrk2];};
-                _mrk2 setMarkerTypeLocal ("group_" + (str _mrksize));
+                _mrk2 setMarkerType ("group_" + (str _mrksize));
 
             };
 
@@ -59,12 +59,12 @@ if (_HQ getVariable [QEGVAR(core,infoMarkers),false]) then {
 
             };
 
-            _mrk setMarkerSizeLocal [0.75,0.75];
+            _mrk setMarkerSize [0.75,0.75];
             if not (_mrksize == -1) then {
 
-                if ((side _x) == east) then {_mrk2 setMarkerSizeLocal [0.85,1.15]};
-                if ((side _x) == west) then {_mrk2 setMarkerSizeLocal [0.85,0.85]};
-                if ((side _x) == resistance) then {_mrk2 setMarkerSizeLocal [0.85,1.05]};
+                if ((side _x) == east) then {_mrk2 setMarkerSize [0.85,1.15]};
+                if ((side _x) == west) then {_mrk2 setMarkerSize [0.85,0.85]};
+                if ((side _x) == resistance) then {_mrk2 setMarkerSize [0.85,1.05]};
 
                 _mrk2 setMarkerPos (position (leader _x));
                 _RydMarks pushBack _mrk2;

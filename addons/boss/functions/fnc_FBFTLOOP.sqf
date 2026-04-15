@@ -71,14 +71,14 @@ while {not (isNull _HQ)} do {
 
                 };
 
-                _mrk setMarkerTypeLocal _mrktype;
-                _mrk setMarkerColorLocal _mrkcolor;
+                _mrk setMarkerType _mrktype;
+                _mrk setMarkerColor _mrkcolor;
 
                 if not (_mrksize == -1) then {
 
                     _mrk2 = _x getVariable "FirstMarkF2";
                     if (isNil "_mrk2") then {_mrk2 = createMarker ["markF2" + (str _x),(leader _x)];_x setVariable ["FirstMarkF2",_mrk2];};
-                    _mrk2 setMarkerTypeLocal ("group_" + (str _mrksize));
+                    _mrk2 setMarkerType ("group_" + (str _mrksize));
 
                 };
 
@@ -94,12 +94,12 @@ while {not (isNull _HQ)} do {
 
                 };
 
-                _mrk setMarkerSizeLocal [0.75,0.75];
+                _mrk setMarkerSize [0.75,0.75];
                 if not (_mrksize == -1) then {
 
-                    if ((side _x) == east) then {_mrk2 setMarkerSizeLocal [0.85,1.15]};
-                    if ((side _x) == west) then {_mrk2 setMarkerSizeLocal [0.85,0.85]};
-                    if ((side _x) == resistance) then {_mrk2 setMarkerSizeLocal [0.85,1.05]};
+                    if ((side _x) == east) then {_mrk2 setMarkerSize [0.85,1.15]};
+                    if ((side _x) == west) then {_mrk2 setMarkerSize [0.85,0.85]};
+                    if ((side _x) == resistance) then {_mrk2 setMarkerSize [0.85,1.05]};
                     _mrk2 setMarkerPos (position (leader _x));
                     _RydMarks pushBack _mrk2;
 
@@ -127,10 +127,10 @@ while {not (isNull _HQ)} do {
 
                 };
 
-                _mrk setMarkerTypeLocal _mrktype;
-                _mrk setMarkerColorLocal _mrkcolor;
+                _mrk setMarkerType _mrktype;
+                _mrk setMarkerColor _mrkcolor;
 
-                _mrk setMarkerSizeLocal [0.75,0.75];
+                _mrk setMarkerSize [0.75,0.75];
 
                 _RydMarksOrd pushBack _mrk;
                 _mrk setMarkerPos (position _x);
