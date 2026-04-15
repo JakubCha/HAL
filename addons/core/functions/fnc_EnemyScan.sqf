@@ -63,7 +63,7 @@ if (_isDebugEnabled) then {
                     };
 
                     // Update marker position and color based on danger level
-                    _markerName setMarkerPosLocal (position (vehicle (leader _x)));
+                    _markerName setMarkerPos (position (vehicle (leader _x)));
 
                     private _markerColor = "ColorGreen";
                     if (_dangerValue > 0.5) then {
@@ -74,7 +74,7 @@ if (_isDebugEnabled) then {
                         };
                     };
 
-                    _markerName setMarkerColorLocal _markerColor;
+                    _markerName setMarkerColor _markerColor;
                     _markerName setMarkerText (str _dangerValue);
                 } forEach _friendlyGroups;
 
