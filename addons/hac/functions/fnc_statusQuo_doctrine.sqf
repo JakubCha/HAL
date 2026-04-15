@@ -94,7 +94,7 @@ if (_HQ getVariable [QEGVAR(core,flee),true]) then
                     if (_HQ getVariable [QEGVAR(core,debugII),false]) then
                         {
                         private _signum = _HQ getVariable [QEGVAR(core,codeSign),"X"];
-                        _i setMarkerColorLocal "ColorPink";
+                        _i setMarkerColor "ColorPink";
                         _i setMarkerText (_signum + "!!!")
                         };
 
